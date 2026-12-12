@@ -37,3 +37,10 @@ Key results files:
 7. [SNPs among closely-related strains, in NEXUS format](07-snp-calling/snps.csv.haplotype.nex)
 8. [TBLASTN coverages of T3SS effector sequences in genome assemblies](09-t3ss/effector_profile_euroxanth.tsv)
 
+## Genome deposits
+
+Three assemblies (X13, X22 and X31) are documented in the [assembly methods](01-genome-de-novo-assembly/README.md), with versioned GenBank accessions and BioSamples under [PRJNA985260](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985260).
+
+## Related research resources
+
+See the [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes) for assembly provenance, public accession reconciliation and selection evidence, and its [companion repository index](https://github.com/davidjstudholme/assembling-bacterial-genomes/blob/main/RELATED_REPOSITORIES.md). Shared strains or projects do not establish sequence identity between assembly versions.
