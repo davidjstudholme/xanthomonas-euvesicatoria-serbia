@@ -25,7 +25,7 @@ This repository contains details of the bioinformatics methods used in our manus
 
 Key results files:
 
-1. [Phylogenomics of the whole set of _X. euvesicatoria_ pv. _euvesciatoria_ strains](04-phylogenomics/01_all_xeu/03_workdir/results)
+1. [Phylogenomics of the whole set of _X. euvesicatoria_ pv. _euvesicatoria_ strains](04-phylogenomics/01_all_xeu/03_workdir/results)
    - [Tree file built using FastTree](04-phylogenomics/01_all_xeu/03_workdir/results/trees/Xeu-all_all.fasttree) [FastTree in iTOL](https://itol.embl.de/tree/14417323151477701766484756)
    - [Tree file built using IQ-Tree](04-phylogenomics/01_all_xeu/03_workdir/results/trees/Xeu-all.IQ-tree_all_snp_alignment.fna.contree) [IQ-TREE in iTOL](https://itol.embl.de/tree/14417323152163721767265233)
    - [Tree file built using RAxML](04-phylogenomics/01_all_xeu/03_workdir/results/trees/RAxML_bipartitionsBranchLabels.Xeu-all.RAxML_all_best) [RAxML tree in iTOL](https://itol.embl.de/tree/14417323152126031767264832) 
@@ -36,6 +36,11 @@ Key results files:
 6. [Read mapping across un-named 75-kb plasmid 2 from strain Xe173 ](06-bwa-alignments/CP170254.1.multi-bamqc/report.pdf)
 7. [SNPs among closely-related strains, in NEXUS format](07-snp-calling/snps.csv.haplotype.nex)
 8. [TBLASTN coverages of T3SS effector sequences in genome assemblies](09-t3ss/effector_profile_euroxanth.tsv)
+
+## Publication and quality summary
+
+- [Publication guide, genome quality statistics and software versions](PUBLICATION_GUIDE.md)
+- [Research handover](RESEARCH_HANDOVER.md)
 
 ## Genome deposits
 
